@@ -1,0 +1,28 @@
+Healthcare RAG Datasets – Useful Links
+
+1.  Disease–Symptom Datasets (Best for beginners)
+
+-   https://www.kaggle.com/datasets/itachi9604/disease-symptom-description-dataset
+-   https://www.kaggle.com/datasets/choongqianzheng/disease-and-symptoms-dataset
+-   https://www.kaggle.com/datasets/nautiyalayush/disease-prediction-using-symptoms
+
+2.  Symptom2Disease Dataset
+
+-   https://www.kaggle.com/datasets/niyarrbarman/symptom2disease
+
+3.  MedQuAD (Medical Question Answer Dataset)
+
+-   https://www.kaggle.com/datasets/pythonafroz/medquad-medical-question-answer-for-ai-research
+-   https://github.com/abachaa/MedQuAD
+-   https://huggingface.co/datasets/lavita/MedQuAD
+
+4.  Comprehensive Medical Q&A Dataset
+
+-   https://www.kaggle.com/datasets/thedevastator/comprehensive-medical-q-a-dataset
+
+5.  MIMIC‑III Clinical Database (Advanced)
+
+-   https://physionet.org/content/mimiciii/
+
+Notes: - Start with Disease–Symptom datasets for your first RAG
+system. - Add MedQuAD later for better conversational answers.
